@@ -1,9 +1,12 @@
 {
-  "name": "domain-finder-mcp",
+  "name": "@iflow-mcp/domain-finder-mcp",
   "version": "1.0.0",
   "description": "Intelligent domain name suggestion MCP server with real-time availability checking",
   "type": "module",
   "main": "dist/server.js",
+  "bin": {
+    "domain-finder-mcp": "dist/server.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js --stdio",
